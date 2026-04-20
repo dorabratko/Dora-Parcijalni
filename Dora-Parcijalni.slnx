@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClassLibrary1/Ispit.Model.csproj" />
+  <Project Path="Dora-Parcijalni/Ispit.Konzola.csproj" />
+</Solution>
